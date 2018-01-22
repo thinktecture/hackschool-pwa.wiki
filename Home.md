@@ -1,1 +1,4 @@
-Welcome to the ngeurope-2018-pwa wiki!
+Welcome to our wiki! Here, you can find the labs for our workshop.
+
+# TODO
+- [ ] Create lab branches
