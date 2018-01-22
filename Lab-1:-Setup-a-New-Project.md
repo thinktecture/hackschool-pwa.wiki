@@ -65,10 +65,13 @@ ng build --prod --output-path dist-sw
 Next, compare the build outputs found in the folders `dist-sw` and `dist` from the previous run. Can you spot any new files in `dist-sw`?
 
 # 6. Configure
-One of the new files found in the build output is `ngsw-worker.js`. This script contains the Service Worker implementation. To register this Service Worker during runtime, you have to add the following line to the `imports` section of your `app.module.ts`:
+One of the new files found in the build output is `ngsw-worker.js`. This script contains the Service Worker implementation. It has to be registered by the application. In order to register this Service Worker during runtime, you have to add the following line to the `imports` section of your `app.module.ts`:
 
-```
-        ServiceWorkerModule.register('ngsw-worker.js', { enabled: environment.production }),
+```ts
+imports: [
+  // …
+  ServiceWorkerModule.register('ngsw-worker.js', { enabled: environment.production })
+]
 ```
 
 # 7. The Easy Way
