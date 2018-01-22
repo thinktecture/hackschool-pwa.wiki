@@ -9,7 +9,7 @@ $ ng serve
 ```
 
 # 3. Try it out
-- [x] Click <a href="http://localhost:4200/" target="_blank">here</a> to open the demo application in a new tab.
+- [x] Press `Ctrl`/`⌘` and click [here](http://localhost:4200/) to open the demo application in a new tab.
 - [x] Open the Developer Tools by pressing `F12` (Windows/Linux) or `⌥⌘I` (macOS).
 - [x] Press the `+` button in the lower right corner of the screen
 - [x] Enter a TODO item
