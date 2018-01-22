@@ -14,5 +14,8 @@ $ ng serve
 - [x] Press the `+` button in the lower right corner of the screen
 - [x] Enter a TODO item
 - [x] Click `Sync`
-- [x] The application should sync without any errors, and you should have three items in your list
+- [x] The application should sync without any errors (check the _Console_ tab in Developer Tools), and you should have three items in your list
 
+If everything worked out fine, the application should look as follows:
+
+[[lab_0_result.png]]
