@@ -64,7 +64,14 @@ ng build --prod --output-path dist-sw
 
 Next, compare the build outputs found in the folders `dist-sw` and `dist` from the previous run. Can you spot any new files in `dist-sw`?
 
-# 6. The Easy Way
+# 6. Configure
+One of the new files found in the build output is `ngsw-worker.js`. This script contains the Service Worker implementation. To register this Service Worker during runtime, you have to add the following line to the `imports` section of your `app.module.ts`:
+
+```
+        ServiceWorkerModule.register('ngsw-worker.js', { enabled: environment.production }),
+```
+
+# 7. The Easy Way
 Angular CLI allows you to create _new_ Service Worker-enabled projects by simply running:
 
 ```
