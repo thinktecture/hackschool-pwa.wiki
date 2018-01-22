@@ -5,7 +5,7 @@ Make sure that you have installed all the prerequisites and performed the setup 
 Once all the `npm i`s are completed, you can launch the demo application client and API. Open two terminals/command lines and navigate to the `client` or `api` subdirectories, respectively. In both windows, run:
 
 ```bash
-$ ng serve
+$ npm start
 ```
 
 # 3. Try it out
