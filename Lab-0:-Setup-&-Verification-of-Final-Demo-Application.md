@@ -47,11 +47,7 @@ The tool will establish a tunnel to your local servers and makes them available 
 Note: always use the **HTTPS URLs**!
 
 # 4. Launch Client
-Before starting the client please make sure to update the `apiUrl` found in `environment.prod.json` in the Angular client to match your public ngrok HTTPS URL for your API. Make sure that the `apiUrl` ends with `/api/`:
-
-```
-https://********.eu.ngrok.io/api/
-```
+Before starting the client please make sure to update the `apiUrl` found in `environment.prod.json` in the Angular client to match your public ngrok HTTPS URL for your API. Make sure that the `apiUrl` ends with `/api/`: `https://********.eu.ngrok.io/api/`
 
 Once the API has started and you've updated the configuration file, switch to the client app window and run:
 
