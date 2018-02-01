@@ -57,7 +57,7 @@ $ npm run start-prod
 
 After successfully compiling the client application via the Angular CLI you can open up a browser at `http://localhost:4200`.
 
-# 3. Run on Your Device: Part 2
+# 5. Run on Your Device: Part 2
 Once the client has started we want to test it on our mobile devices. Like the API we will use ngrok to achieve this.
 Open a new terminal/command line and run:
 
@@ -75,7 +75,7 @@ ngrok http 4200 --host-header=localhost --region=eu #for the client app
 
 Use the public HTTPS URL shown by ngrok to launch the demo application on your mobile device.
 
-# 5. Try It Out
+# 6. Try It Out
 - [ ] Press `Ctrl`/`⌘` and click [here](http://localhost:4200/) to open the demo application in a new tab.
 - [ ] Open the Developer Tools by pressing `F12` (Windows/Linux) or `⌥⌘I` (macOS).
 - [ ] Press the `+` button in the lower right corner of the screen
