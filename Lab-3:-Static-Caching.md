@@ -29,7 +29,7 @@ After installing the Service Worker, cached versions will now be used. However, 
 
 This service offers an `available` observable which is triggered whenever there’s an update. Please adjust the `register` method of the `UpdateService` found in `client/src/modules/app/services/update.service.ts` to show a notification in case there’s updated content. You might use the `NotificationService` provided in the `constructor`.
 
-Due to an Angular bug, the `available` observable might not be triggered in all cases.
+Due to an Angular bug, the `available` observable might not be triggered in all cases. Hence, you might not see the update banner.
 
 # 4. Test static caching
 The Service Worker is only included in production builds. Please stop the previous test server running inside the `client` directory and run:
