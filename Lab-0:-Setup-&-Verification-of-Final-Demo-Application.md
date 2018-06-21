@@ -1,5 +1,5 @@
 # 1. Prerequisites
-Make sure that you have installed all the prerequisites and performed the setup steps described [here](https://github.com/thinktecture/ngeurope-2018-pwa). We recommend using the versions noted there.
+Make sure that you have installed all the prerequisites and performed the setup steps described [here](https://github.com/thinktecture/hackschool-pwa). We recommend using the versions noted there.
 
 Before we start, please make sure you have the latest version of the repository. To ensure this, open a terminal/command line and navigate to the repository folder. Then run:
 

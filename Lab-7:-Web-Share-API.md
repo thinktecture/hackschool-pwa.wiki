@@ -3,7 +3,7 @@ But following the principle of progressive enhancements, in this lab we will als
 
 # 1. Switch Branch
 
-Please run the following commands on your command line, e.g. in the root `ngeurope-2018-pwa` root folder:
+Please run the following commands on your command line, e.g. in the root `hackschool-pwa` root folder:
 
 ```
 $ git reset --hard
