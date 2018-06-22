@@ -29,8 +29,6 @@ After installing the Service Worker, cached versions will now be used. However, 
 
 This service offers an `available` observable which is triggered whenever there’s an update. Please adjust the `register` method of the `UpdateService` found in `client/src/modules/app/services/update.service.ts` to show a notification in case there’s updated content. You might use the `NotificationService` provided in the `constructor`.
 
-Due to an Angular bug, the `available` observable might not be triggered in all cases. Hence, you might not see the update banner.
-
 # 4. Test static caching
 The Service Worker is only included in production builds. Please stop the previous test server running inside the `client` directory and run:
 
@@ -42,7 +40,7 @@ Next, perform the following steps.
 
 - [ ] Press `Ctrl`/`⌘` and click [here](http://localhost:4200/) to open the demo application in a new tab.
 - [ ] Turn off any data connections in your browser/mobile device (see below).
-- [ ] Click/tap the _Reload_ button in order to check if the application still comes up. (**Note:** Due to [a bug](https://github.com/angular/angular/issues/21636) this might currently not be working.)
+- [ ] Click/tap the _Reload_ button in order to check if the application still comes up.
 - [ ] Turn data connections back on.
 - [ ] Close Dev Tools if they are still open.
 - [ ] Change a source file and let the app rebuild. Check if the update notification comes up (Desktop only).
