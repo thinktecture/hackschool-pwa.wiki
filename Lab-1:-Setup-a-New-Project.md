@@ -34,6 +34,10 @@ $ ng add @angular/pwa
 
 Which files have been added/changed?
 
+```
+$ git diff -- . ':(exclude)package-lock.json'
+```
+
 # 4. Compare Build Outputs
 
 On your terminal/command line, please execute:
@@ -54,15 +58,6 @@ After successfully compiling and running on a local web server, please open your
 
 Reload the page and you should see standard 'Welcome to app!' Angular CLI starter app now.
 
-To verify that the Angular Service Worker is working, please open Dev Tools, navigate to the _Application_ tab and have a look at the _Application - Service Workers_ entry. This should look like this:
+To verify that the Angular Service Worker is working, please open Dev Tools by pressing `F12` (Windows/Linux) or `⌥⌘I` (macOS), navigate to the _Application_ tab and have a look at the _Application - Service Workers_ entry. It should look like this:
 
 [[lab_1_heroes_sw.png]]
-
-# 6. The Easy Way
-Of course, Angular CLI allows you to create _new_ Service Worker-enabled projects by simply running:
-
-```
-$ ng new NAME --service-worker
-```
-
-This method installs the `@angular/pwa` package and automatically enables Service Worker generation for the default app in `angular.json`.
