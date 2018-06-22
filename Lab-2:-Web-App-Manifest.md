@@ -30,7 +30,11 @@ _You don’t need the `scope` property._
 # 3. Test Your Web App Manifest
 
 Now you’re ready to go! Let’s test your new Web App Manifest. You can either use a compatible device or test the metadata in Chrome’s developer tools.
-Start the application by running `npm run start-prod`.
+Start the application by running:
+
+```
+$ npm run start-prod
+```
 
 ## Device
 Remember: you can test the application on your device by using `ngrok` tunnels.
