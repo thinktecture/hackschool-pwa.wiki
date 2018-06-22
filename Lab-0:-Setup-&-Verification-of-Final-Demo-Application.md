@@ -46,6 +46,8 @@ ngrok http 9090 --host-header=localhost --region=eu
 The tool will establish a tunnel to your local servers and makes them available using a public hostname, via HTTP and HTTPS.
 Note: always use the **HTTPS URLs**!
 
+If you have an ngrok subscription, make sure to logout first. Some subscriptions only allow a single active tunnel at a time.
+
 # 4. Launch Client
 Before starting the client please make sure to update the `apiUrl` found in `environment.prod.json` in the Angular client to match your public ngrok HTTPS URL for your API. Make sure that the `apiUrl` ends with `/api/`: `https://********.eu.ngrok.io/api/`
 
