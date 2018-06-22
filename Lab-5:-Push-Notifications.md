@@ -18,6 +18,8 @@ The `@angular/service-worker` package provides a `SwPush` service which can be u
 - [ ] Register the subscription with the API (`ApiService` offers a `post` method)
 - [ ] Use `push/register` as the request URL
 
+_Don’t forget to subscribe to the `post` method._
+
 # 3. Generate VAPID Keys
 
 For sending push notifications, you need a valid pair of keys for the [_Voluntary Application Server Identification (VAPID) for Web Push_](https://tools.ietf.org/html/draft-ietf-webpush-vapid-04) standard.
@@ -35,12 +37,12 @@ On the _Debug_ page of the demo application, click the _Send Push Notification_ 
 
 # 5. Extend the Notification
 
-The actual notification is sent in the `_notifyAll` method of the API's `PushController` (`api/src/controllers/push.ts`). Notifications can provide [more information](https://developer.mozilla.org/en-US/docs/Web/API/Notification/Notification) than only a title, body and icon. Please extend the notification by an image of your choice.
+The actual notification is sent in the `_notifyAll` method of the API's `PushController` (`api/src/controllers/push.ts`). Notifications can provide [more information](https://developer.mozilla.org/en-US/docs/Web/API/Notification/Notification) than only a title, body and icon. Please extend the notification by an `image` of your choice.
 
 # 6. Test Push Notifications
 
 In order to test push notifications, make sure to run a productive build in order to register the service worker. 
 
 ```
-$ ng serve --prod
+$ npm run start-prod
 ```
