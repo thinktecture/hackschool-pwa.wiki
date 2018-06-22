@@ -29,7 +29,7 @@ Before we can actually synchronize our data between server and client, make sure
 $ npm start
 ```
 
-Now, the API is listening on port 9090. The client is already set up to use this URL for the development environment. Hence, stop the previous test server and run the following command in the `client directory`:
+Now, the API is listening on port 9090. The client is already set up to use this URL for the development environment. Hence, stop the previous test server and run the following command in the `client` directory:
 
 ```
 $ npm start
@@ -42,17 +42,7 @@ $ npm start
 
 # 4. Synchronize Your Data
 
-Next, we want to synchronize our local dataset with the remote server. In order to do so, please implement the `sync` method in the application’s `HomeComponent` (`client/src/modules/app/components/home/home.component.ts`).
-
-- [ ] Fetch the to-do list items from the `TodoService`
-- [ ] Pass the items to the `sync` method of the `SyncService`
-- [ ] Retrieve the synchronized result and pass it to the `overwrite` method of `TodoService`
-- [ ] Assign the result to the `items` property of `HomeComponent`
-
-_Hint_: you will need [pipeables](https://github.com/ReactiveX/rxjs/blob/master/doc/pipeable-operators.md), [switchMap](https://www.learnrxjs.io/operators/transformation/switchmap.html), [fromPromise](https://www.learnrxjs.io/operators/creation/frompromise.html) and [tap](https://github.com/ReactiveX/rxjs/blob/5.5.2/src/operators/tap.ts#L14).
-Have fun with RxJS and don’t forget to subscribe!
-
-Now, the _Sync_ button should work as well. Try it:
+Next, we want to synchronize our local dataset with the remote server. In order to do so, click the _Sync_ button. Try it:
 
 - [ ] In the Developer Tools, delete all IndexedDB databases.
 - [ ] Reload the application and add click the _Sync_ button.
