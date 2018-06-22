@@ -14,30 +14,20 @@ $ git checkout workshop/lab2
 
 # 2. Creating the Manifest File
 
-The application manifest is typically called `manifest.json`. Create this file inside the `client/src` folder.
+The application manifest file is called `manifest.json`. You can find this file inside the `client/src` folder.
 
-You can find more information on the content [here](https://developers.google.com/web/fundamentals/web-app-manifest/). Please define:
+Please find a template for the content of this file [here](https://developers.google.com/web/fundamentals/web-app-manifest/). Using this template, please define:
 - [ ] a `short_name`
 - [ ] a `name`
 - [ ] a 144x144, 512x512 and 1024x1024 PNG icon (icons can be found in the `assets` subdirectory)
 - [ ] a `theme_color` (suggested color `#ff584f`)
 - [ ] a `background_color` (suggested color `#ffffff`)
-- [ ] a `start_url` (resolving to the application)
+- [ ] a `start_url` (resolving to the application: `./index.html`)
 - [ ] application should run in `standalone` display mode
 
-# 3. Include in Build
+_You don’t need the `scope` property._
 
-The `manifest.json` file has to be distributed with the application itself. In order to do so, please extend the configuration found in `.angular-cli.json` by specifying the manifest file in the `assets` array of the first app.
-
-# 4. Link Manifest
-
-In order to have the browser load the `manifest.json` file, it has to be referenced in your `index.html`. To do so, add the following line to the `head` element of your index file.
-
-```html
-<link rel="manifest" href="manifest.json">
-```
-
-# 5. Test Your Web App Manifest
+# 3. Test Your Web App Manifest
 
 Now you’re ready to go! Let’s test your new Web App Manifest. You can either use a compatible device or test the metadata in Chrome’s developer tools.
 Start the application by running `npm run start-prod`.
